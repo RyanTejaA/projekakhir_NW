@@ -1,0 +1,70 @@
+{
+  "2026-12-07": [
+    {
+      "activity": "Statistika Dasar",
+      "goals": [
+        "Baca materi distribusi normal",
+        "Kerjakan 5 soal latihan"
+      ],
+      "minutes": 20
+    }
+  ],
+  "2026-12-08": [
+    {
+      "activity": "Kalkulus Lanjut",
+      "goals": [
+        "Latihan integral lipat",
+        "Catat rumus penting"
+      ],
+      "minutes": 45
+    }
+  ],
+  "2026-12-09": [
+    {
+      "activity": "Aljabar Matriks",
+      "goals": [
+        "Uji determinan dan invers matriks"
+      ],
+      "minutes": 30
+    }
+  ],
+  "2026-12-10": [
+    {
+      "activity": "Matematika Diskrit",
+      "goals": [
+        "Pelajari relasi dan fungsi",
+        "Buat ringkasan definisi"
+      ],
+      "minutes": 60
+    }
+  ],
+  "2026-12-11": [
+    {
+      "activity": "Pemrograman Dasar",
+      "goals": [
+        "Uji coba timer dan log JSON",
+        "Cek perataan grafik batang"
+      ],
+      "minutes": 40
+    }
+  ],
+  "2026-12-12": [
+    {
+      "activity": "Arsitektur Komputer",
+      "goals": [
+        "Pahami struktur memori dan bus"
+      ],
+      "minutes": 50
+    }
+  ],
+  "2026-12-13": [
+    {
+      "activity": "Pemrograman Dasar",
+      "goals": [
+        "Demo aplikasi versi polos",
+        "Pastikan semua tombol berfungsi"
+      ],
+      "minutes": 35
+    }
+  ]
+}
